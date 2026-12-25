@@ -1,5 +1,5 @@
 Names Norton, adult, SYS
-I'll try to add active alters u might see:
+I'll try to add active alters u might see
 
 
 
