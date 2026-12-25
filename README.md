@@ -3,7 +3,8 @@ I'll try to add active alters u might see:
 
 
 
-                                                                       https://i.pinimg.com/736x/dd/9c/92/dd9c9220a1cb88b98c73b131f83079dc.jpg
+                                                                       <img width="736" height="906" alt="CLOWN" src="https://github.com/user-attachments/assets/ab622156-defa-40db-8794-78de22c089f6" />
+
                                                                        
                                                                        
 
